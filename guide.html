@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlastOrthoSentinel - User guide</title><link rel="stylesheet" href="css/style.css">
+<style>:root{--brand:#0E6655;--brand-2:#1F618D;}</style></head>
+<body>
+<header class="top"><div><h1>PlastOrthoSentinel - User guide</h1><p>AI agent for plastic and orthopaedic surgery: pre-op optimisation, wounds and flaps, Ottawa rules, hip fracture and spine</p></div>
+<nav class="top-actions"><a class="btn3d gold" href="index.html">Open the app</a><a class="btn3d light" href="feedback.html">Give feedback</a></nav></header>
+<div class="page">
+<div class="banner"><b>Please read:</b> PlastOrthoSentinel is a research prototype for evaluation only. It is not a medical device, does not diagnose, never chooses an operation, implant or dose, and must not be used for real care decisions. After surgery, if you have signs of sepsis or sudden breathlessness or chest pain, call 999.</div>
+
+<h2>1. What the app does</h2>
+<p>Plastic surgery repairs and reconstructs the body (and includes cosmetic surgery); orthopaedic surgery treats bones, joints and the spine. Both share the same surgical journey: getting ready for surgery, the operation, wound care and recovery. Both also carry particular risks: unrealistic expectations and body image distress in cosmetic surgery, and missed fractures or complications in orthopaedics.</p>
+<p>PlastOrthoSentinel is one AI agent for both specialties. Each tool is labelled <b>Plastic</b>, <b>Ortho</b> or <b>Both</b>. Open data for surgery is scarce, so most tools use published rules and checklists, and the spine tools add explainable AI models. The surgeon always makes the plan.</p>
+<p><b>Who it is for:</b> plastic and orthopaedic surgeons, surgical trainees, theatre and ward nurses, physiotherapists, patients, researchers and students.</p>
+<p>It was built from the challenges set out in the requirements document <i>AI Agent Apps for Medical Areas</i>: safety first, explanations for every result, separate clinician and patient views, human approval of every decision, and honest reporting of what the AI can and cannot do.</p>
+
+<h2>2. Quick start (five minutes)</h2>
+<div class="step"><div class="n">1</div><div>Open the app and watch the <b>short tour video</b> (about 90 seconds) at the top of the page.</div></div>
+<div class="step"><div class="n">2</div><div>Press <b>▶ Guided tour</b>. Example patients (Lucy (breast reduction), Mark (free flap) and Dorothy (hip fracture)) take you through every tool with no typing needed.</div></div>
+<div class="step"><div class="n">3</div><div>Switch between the <b>Clinician view</b> and the <b>Patient view</b> at the top to see how each audience is served.</div></div>
+<div class="step"><div class="n">4</div><div>Open <b>AI analytics</b> and <b>Trust and governance</b> to see the data and checks behind the AI models.</div></div>
+<div class="step"><div class="n">5</div><div>Press <b>Give feedback</b> and complete the form (about 10 minutes).</div></div>
+
+<h2>3. Clinician view and patient view</h2>
+<p>The switch at the top changes who the app is speaking to. The <b>patient view</b> shows only the tools meant for patients, uses everyday wording, puts emergency advice first and hides model scores that could be misread. The <b>clinician view</b> shows every tool, the scores, the AI models and their explanation bars, and the treatment plan with Accept, Change and Reject buttons. Your choice is remembered in this browser only.</p>
+
+<h2>4. How the agent works</h2>
+<p>Every tool follows five steps, and each one is written into the <b>Agent trace</b> panel on the right: <b>Perceive</b> (it reads the inputs and checks for unlikely values), <b>Plan</b> (it decides which rules apply, always checking red flags first), <b>Act</b> (it works out the score or prediction), <b>Check</b> (it applies the safety rules and the confidence level) and <b>Explain</b> (it gives its reasons and the guideline source). If inputs are missing, the result is marked as uncertain rather than guessed.</p>
+
+<h2>5. The tools, one by one</h2>
+<p>Each tool is a large 3D button. Press it and the tool opens underneath.</p>
+<h3>🩺 Pre-op optimisation (Both)</h3><p>Builds the optimisation plan: stop smoking at least 4 weeks before, BMI, HbA1c of 69 mmol/mol or below for planned surgery (CPOC), anaemia, ASA grade, anticoagulants, the national VTE risk assessment (NICE NG89), and the cooling-off period for cosmetic surgery.</p><p><b>Example:</b> Lucy, 34, breast reduction, smoker: stop smoking first; two-week cooling-off period.</p><h3>🪞 Expectations and wellbeing (Plastic)</h3><p>Explains that any image simulation is an approximation, not a promise, and that there should be at least two weeks between consultation and consent. Prompts suggest a validated body dysmorphic disorder screen and psychological assessment when warning signs appear. The patient view uses gentle, first-person questions.</p><h3>🩹 Wound check (Both)</h3><p>Daily questions on infection signs (same-day contact) and sepsis signs (999). No photos are used, to protect privacy.</p><h3>🌡️ Free flap monitoring (Plastic)</h3><p>A timed observation chart (colour, capillary refill, temperature, firmness, Doppler signal, pinprick bleeding). Any sign of poor inflow or venous congestion gives an 'inform the surgeon now' alert, and refill time is charted.</p><p><b>Example:</b> Mark, 45, 6 hours after a free flap: pale, cool, refill 4 seconds: inform the surgeon now.</p><h3>🦵 Injury X-ray rules (Ortho)</h3><p>The Ottawa ankle, foot and knee rules show whether an X-ray is needed after an injury, safely avoiding many unneeded X-rays.</p><p><b>Example:</b> Ankle pain with tenderness at the tip of the outer ankle bone: ankle X-ray needed.</p><h3>🦴 Hip fracture score (Ortho)</h3><p>The Nottingham Hip Fracture Score (0-10; 5 or more is higher risk of death within 30 days) followed by the NICE CG124 care plan: surgery on the day of or after admission, orthogeriatric care, nerve block, early mobilisation, falls and bone health. The score is never a reason to deny surgery.</p><p><b>Example:</b> Dorothy, 87: NHFS 7, higher risk.</p><h3>🧬 Spine pathway (Ortho)</h3><p>Cauda equina red flags come first (emergency). Then two teaching models, learned from 310 people, read six measurements from a side-view spine X-ray: is the spine abnormal, and if so does it look like a slipped vertebra (spondylolisthesis) or a disc hernia? The result is matched to the NICE NG59 pathway.</p><h3>🚶 Rehabilitation tracker (Both)</h3><p>A daily pain and walking diary with trend charts. Calf pain or swelling, or sudden breathlessness, give urgent advice (possible blood clot); signs of hip dislocation or wound infection give same-day advice; rising pain is flagged.</p><h3>✍️ Surgeon sign-off</h3><p>The surgeon records their own plan (approach, implant or flap choice, risks discussed) and confirms it. Once a plan is started, reports cannot be exported until it is signed off.</p>
+<h3>📊 AI analytics (clinician view)</h3><p>Explore the open datasets behind the models: choose a dataset and a factor, and the chart shows how often the outcome happened in each group, next to the model's performance on people it had not seen. This shows the patterns the AI learned and where it is less reliable.</p>
+<h3>🛡️ Trust and governance</h3><p>Built on the V-EGRCSbyD framework (Validation, Ethics, Governance, Risk, Compliance and Security by Design). It has five parts: <b>model cards</b> (what each model learned from, its accuracy, calibration and limits), <b>fairness by group</b> (performance for different groups, with a warning when they differ), the <b>audit log</b> of this session (download or clear), <b>consent and data controls</b> (including a button that clears everything), and the <b>15 minimum architecture items</b> from the requirements document, marked honestly as met, partly met or planned. A link lets you report a safety concern.</p>
+<h3>💷 ROI calculator</h3><p>Works out set-up and running costs, savings, payback and three-year return on investment, with every figure editable.</p>
+
+<h2>6. Reading the results</h2>
+<p>Results use traffic-light colours: <span class="pill green">green</span> means routine, <span class="pill amber">amber</span> means action is suggested, and <span class="pill red">red</span> means urgent attention; a red banner means emergency help now. In explanation bars, orange bars push the estimate up and green bars pull it down, compared with an average person in the study. Every AI estimate shows its <b>confidence</b> (lower when inputs are missing) and how many of the <b>10 most similar people</b> in the open data had the outcome.</p>
+
+<h2>7. Where the AI predictions come from</h2>
+<p>Every model is an explainable logistic regression (one weight per input) trained on openly available research data by <code>model/train_model.py</code>, and checked with 5-fold cross-validation so every score is measured on people the model had not seen. AUROC measures how well a model ranks people: 0.5 is a coin toss and 1.0 is perfect.</p>
+<ul><li><b>Abnormal spine (disc hernia or slip)</b>: Vertebral column data (Berthonnaud et al., 2005), UCI Machine Learning Repository; 310 people; tested on people it had not seen, AUROC 0.93 (a black-box model: 0.90). One centre in France; age and sex not recorded, so fairness cannot be checked. Teaching demonstrator only.</li><li><b>Spondylolisthesis rather than disc hernia</b>: Vertebral column data (Berthonnaud et al., 2005), UCI Machine Learning Repository; 210 people; tested on people it had not seen, AUROC 0.99 (a black-box model: 0.98). One centre in France; age and sex not recorded, so fairness cannot be checked. Teaching demonstrator only.</li></ul>
+<p>These are research and teaching models from small or specific populations. They must be re-trained and validated on local NHS data, with clinical safety sign-off, before any real use.</p>
+
+<h2>8. Safety and limits</h2>
+<ul><li>The app never chooses an operation, an implant, a flap or a dose; the surgeon records their own plan.</li><li>Sepsis, blood clot and cauda equina red flags always come first.</li><li>No photos are used in version 1, to protect highly identifiable images.</li><li>The spine models come from one small centre with no age or sex recorded, so fairness cannot be checked; they are teaching demonstrators only.</li>
+<li>The app supports decisions; it never makes them. Treatment plan points need a clinician's Accept, Change or Reject, and every report has a signature line.</li></ul>
+
+<h2>9. Privacy</h2>
+<p>Everything runs inside your web browser. The app has no database and sends no data to any server. Nothing is kept after you close the page, except your choice of view and any diary you choose to save on this device; the Trust and governance tool has a button that clears everything. Anonymous visit and button-click counts are collected with GoatCounter (no cookies, no personal data). Do not enter real patient names or NHS numbers during evaluation.</p>
+
+<h2>10. Videos</h2>
+<p>The app's own tour video (about 90 seconds) and the shared video <i>AI in healthcare: why AI agents? Benefits and safety, with Trust-Sentinel</i> are stored inside the app, so they play even on networks that block YouTube. Links to the other apps in the family and their tour videos are in the section <i>More AI agent apps and videos</i> on the home page.</p>
+
+<h2>11. Exporting a report</h2>
+<p>Press <b>Export report</b> to download an HTML summary of everything you ran, including the clinician's decisions on plan points. Open it in a browser and use <i>Print → Save as PDF</i> if you need a PDF.</p>
+
+<h2>12. Running and hosting the app</h2>
+<p><b>On your own computer:</b> download the repository and open <code>index.html</code> in Chrome, Edge, Firefox or Safari. No installation is needed.</p>
+<p><b>Source code:</b> <a href="https://github.com/Muthuuk/PlastOrthoSentinel">github.com/Muthuuk/PlastOrthoSentinel</a>. Please cite the Zenodo DOI shown in the app's footer.</p>
+<p><b>On Render.com:</b> create a new <i>Blueprint</i> and point it at the repository. The included <code>render.yaml</code> sets up a free static site with security headers.</p>
+<p><b>Model training (Google Colab):</b> <a href="https://colab.research.google.com/github/Muthuuk/PlastOrthoSentinel/blob/main/notebooks/PlastOrthoSentinel_Colab.ipynb" target="_blank" rel="noopener">open the notebook in Google Colab</a> (free, runs in your browser). It re-trains every model and draws the charts. On your own computer, run <code>python model/train_model.py</code>.</p>
+<p><b>New versions:</b> change the version number in <code>CITATION.cff</code> and push. A GitHub release is then created automatically, and Zenodo issues a new DOI version.</p>
+
+<h2>13. Giving feedback</h2>
+<p>Press <b>Give feedback</b>. The shared Microsoft Form opens in a new tab with PlastOrthoSentinel already selected. If it does not open, the built-in feedback page asks the same questions, including the System Usability Scale and the Toothbrush Test.</p>
+<p class="hint">Version 1.0.0 · Licence: MIT · Contact: muthu.ramachandran@forti5.tech</p>
+</div>
+<!-- Anonymous usage counting with GoatCounter (goatcounter.com): page visits and button clicks for this app,
+     with no cookies and no personal data. Visits are counted as "plastorthosentinel/home" and clicks as "plastorthosentinel/click/<button label>". -->
+<script>
+  window.goatcounter = { path: function (p) { return "plastorthosentinel" + (p === "/" || p === "/index.html" ? "/home" : p); } };
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("button, a");
+    if (!b || !window.goatcounter || !window.goatcounter.count) return;
+    var t = (b.innerText || b.getAttribute("aria-label") || "").replace(/\s+/g, " ").trim().slice(0, 60);
+    if (t) window.goatcounter.count({ path: "plastorthosentinel/click/" + t, title: t, event: true });
+  });
+</script>
+<script data-goatcounter="https://muthu-ai-apps.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
