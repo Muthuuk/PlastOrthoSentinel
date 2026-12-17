@@ -2,7 +2,7 @@
   "title": "PlastOrthoSentinel: AI agent for plastic and orthopaedic surgery: pre-op optimisation, wounds and flaps, Ottawa rules, hip fracture and spine (ABH 2027 research prototype)",
   "description": "PlastOrthoSentinel is an AI agent for plastic and orthopaedic surgery in one app. It builds pre-operative optimisation plans (CPOC, NICE), supports realistic expectations and body dysmorphic disorder screening before cosmetic surgery, checks wounds for infection and sepsis, records free flap observations with compromise alerts, applies the Ottawa ankle, foot and knee rules, works out the Nottingham Hip Fracture Score with the NICE CG124 care plan, matches spine X-ray measurements to the NICE NG59 pathway using explainable models trained on the open vertebral column data, tracks rehabilitation, and requires surgeon sign-off. Research prototype; not a medical device.",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "creators": [
     {

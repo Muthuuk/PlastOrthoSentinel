@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using these metadata."
 title: "PlastOrthoSentinel: AI agent for plastic and orthopaedic surgery: pre-op optimisation, wounds and flaps, Ottawa rules, hip fracture and spine"
-version: "1.0.0"
+version: "1.0.1"
 date-released: 2026-12-17
 license: MIT
 repository-code: "https://github.com/Muthuuk/PlastOrthoSentinel"
